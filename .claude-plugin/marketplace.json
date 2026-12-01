@@ -1,0 +1,5 @@
+{
+  "name": "soft-grey",
+  "owner": { "name": "Lsk-glitch" },
+  "plugins": [{ "name": "soft-grey", "source": "./" }]
+}
